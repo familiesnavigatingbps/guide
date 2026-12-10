@@ -34,6 +34,10 @@ h3{font-size:21px;font-weight:600;margin-bottom:4px}
 .row{display:grid;grid-template-columns:13.5em minmax(0,1fr);gap:14px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
 .row:first-child{border-top:0}
 .lab b{display:block;font-weight:800;line-height:1.25}
+.gc{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 12px;margin-top:10px;border-radius:10px;background:var(--panel);color:var(--blue);border:1px solid var(--line);font:700 14px/1.2 "Nunito Sans",sans-serif;text-decoration:none;white-space:nowrap}
+.gc:hover,.gc:focus-visible{border-color:var(--blue)}
+.gc.ic{min-height:0;width:34px;height:34px;padding:0;margin:0 0 0 4px;justify-content:center;vertical-align:middle}
+.when .gc{display:flex;width:fit-content;white-space:normal}
 .lab span{font-size:14px;color:var(--soft)}
 .tr{position:relative;height:30px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/11 - 1px),var(--line) calc(100%/11 - 1px) calc(100%/11));border-radius:6px}
 .bar{position:absolute;top:5px;bottom:5px;border-radius:6px;background:var(--blue)}
@@ -109,18 +113,21 @@ footer{font-size:14px;color:var(--soft)}
 <h2>What to do, and when</h2>
 <ol class="steps">
 <li class="step"><div class="when">Now</div><div>
-<h3>Find your school list and rank it</h3>
+<h3>Find your school list</h3>
 <p>Your list of 10 to 14 schools depends on your home address. Look it up on the <a href="https://boston.explore.avela.org/">Great Starts website</a> (<a href="https://youtu.be/ZYFch1miixI?si=U36w7bOi_N844m8A">how-to video</a>) and check last year's <a href="https://docs.google.com/spreadsheets/d/1TZDVvQE-N1btyTBTUx8GhWDx4zH3HccQxsVZDDqfXzU/edit?gid=497920146#gid=497920146">2026–27 School Demand Report</a>.</p>
-<h3 style="margin-top:20px">BPS School Tours</h3>
-<p>Visit schools. See the <a href="https://drive.google.com/file/d/1cI3T-ogg9dQh20FIqBbhJBZdcDcw4SGg/view">school tour schedule</a>.</p>
-<p>Rank schools in your true order of preference. Your chances are better if you rank a lot of schools, and there is no "gaming" involved.</p>
 </div></li>
-<li class="step"><div class="when">January 5 – February 5<small>Priority window</small></div><div>
+<li class="step"><div class="when">November – January</div><div>
+<h3>BPS School Tours</h3>
+<p>Visit schools. See the <a href="https://drive.google.com/file/d/1cI3T-ogg9dQh20FIqBbhJBZdcDcw4SGg/view">school tour schedule</a>.</p>
+<p>You can also meet many schools at once at the <b>BPS Showcase of Schools</b>, December 12, 9 AM – 1 PM, Bruce Bolling Building. <a class="gc ic" title="Add to Google Calendar" aria-label="Add BPS Showcase of Schools to Google Calendar" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;ctz=America%2FNew_York&amp;text=BPS+Showcase+of+Schools&amp;dates=20261212T090000%2F20261212T130000&amp;location=Bruce+Bolling+Building%2C+2300+Washington+St%2C+Roxbury%2C+MA&amp;details=Meet+BPS+schools+in+one+place+before+registration+opens."><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a></p>
+<p>Then rank schools in your true order of preference. Your chances are better if you rank a lot of schools, and there is no "gaming" involved.</p>
+</div></li>
+<li class="step"><div class="when">January 5 – February 5<small>Priority window</small><a class="gc" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;ctz=America%2FNew_York&amp;text=BPS+priority+registration+window+%28K0%2C+K1%2C+K2%29&amp;dates=20270105%2F20270206&amp;details=Register+at+https%3A%2F%2Fapply.avela.org%2Fboston+between+January+5+and+February+5.+Don%27t+wait+until+the+last+day%3A+staff+need+business+hours+to+approve+paperwork."><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Add to Google Calendar</a></div><div>
 <h3>Register</h3>
 <p><a href="https://www.bostonpublicschools.org/enrollment/welcome-services/registration">Review</a> registration process. <a href="https://www.bostonpublicschools.org/enrollment/welcome-services/registration#fs-panel-19696">Gather</a> documents. Register at <a href="https://apply.avela.org/boston">apply.avela.org/boston</a>. Appointments are no longer required. Registering earlier or later in the window gives no advantage.</p>
 <p class="tip"><b>Don't wait until the last day.</b> Welcome Center staff need business hours to approve your paperwork. A registration sent at 11:59pm on February 5 won't make the priority round.</p>
 </div></li>
-<li class="step dead"><div class="when">March 31</div><div>
+<li class="step dead"><div class="when">March 31<a class="gc" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;ctz=America%2FNew_York&amp;text=BPS+school+assignments+released&amp;dates=20270331%2F20270401&amp;details=BPS+will+likely+release+school+assignments+today%2C+usually+near+the+end+of+the+day."><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Add to Google Calendar</a></div><div>
 <h3>Assignment notifications</h3>
 <p>BPS will likely release school assignments on March 31, usually near the end of the day. You'll be assigned to one school and placed on the waitlists of every school you ranked higher.</p>
 <p><b>How the lottery worked:</b> Each family gets a random number, which sets a virtual line. When it's your turn, you're assigned the first school on your list, top to bottom, that still has an open seat. <a href="#how">See an example</a>.</p>
@@ -130,11 +137,11 @@ footer{font-size:14px;color:var(--soft)}
 <p>You can stay on any number of waitlists until August 1. If a seat opens at a school you ranked higher, BPS assumes you want it and moves you there automatically.</p>
 <p>If you're 100% happy with your assigned school, accept it as soon as possible. If you're sure you don't want a seat, release it so another family gets it sooner.</p>
 </div></li>
-<li class="step dead"><div class="when">August 1 (TBA)<small>Deadline</small></div><div>
+<li class="step dead"><div class="when">August 1<a class="gc" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;ctz=America%2FNew_York&amp;text=BPS+waitlist+deadline%3A+keep+just+one+waitlist&amp;dates=20270801%2F20270802&amp;details=By+August+1%2C+choose+the+one+waitlist+to+stay+on.+If+you+do+nothing%2C+BPS+keeps+you+on+the+list+for+your+%231+ranked+school."><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Add to Google Calendar</a></div><div>
 <h3>Choose the one waitlist to keep</h3>
 <p>By August 1 you must pick a single waitlist. If you do nothing, BPS keeps you on the list for your #1 ranked school. You may prefer a school where your waitlist number is lower. After this, Welcome Center staff contact you directly to confirm before offering a seat.</p>
 </div></li>
-<li class="step"><div class="when">August to September<small>Past pattern</small></div><div>
+<li class="step"><div class="when">August – September<small>Past pattern</small></div><div>
 <h3>Watch for the big waitlist moves</h3>
 <p>In past years waitlists moved most after mid-August, once everyone trimmed to one list, and again 8 days after school starts, when BPS can release seats held by no-shows.</p>
 </div></li>
@@ -175,7 +182,7 @@ footer{font-size:14px;color:var(--soft)}
 <h2>Open seats last year, by grade</h2>
 <p>Rough counts from the demand report. K0 is the hardest to get.</p>
 <div class="seats" id="seats"></div>
-<p class="small">K0 (age 3): most families arrange their own care. K1: better odds, though not universal yet. K2: a seat for every child, but maybe not at the school you want.</p>
+<p class="small">K0 (age 3): most families arrange their own care.<br>K1 (age 4 by Sept 1): better odds, though not universal yet.<br>K2 (age 5 by Sept 1): a seat for every child, but maybe not at the school you want.</p>
 </div>
 <div>
 <h2>Have a backup plan</h2>
@@ -198,6 +205,7 @@ footer{font-size:14px;color:var(--soft)}
 <a href="https://apply.avela.org/boston"><b>Register in Avela</b><span>apply.avela.org/boston</span></a>
 <a href="https://www.bostonpublicschools.org/enrollment/welcome-services/registration"><b>BPS Welcome Services</b><span>Official registration info and Welcome Centers</span></a>
 <a href="https://www.bostonpublicschools.org/enrollment/welcome-services/school-information-sessions"><b>School information sessions</b><span>BPS open houses, tours and info sessions</span></a>
+<a href="https://boston.explore.avela.org/"><b>Great Starts website</b><span>Find the schools on your list by address</span></a>
 <a href="https://youtu.be/ZYFch1miixI?si=U36w7bOi_N844m8A"><b>Build your school list</b><span>Video: using the Great Starts website</span></a>
 <a href="https://docs.google.com/spreadsheets/d/1TZDVvQE-N1btyTBTUx8GhWDx4zH3HccQxsVZDDqfXzU/edit?gid=497920146#gid=497920146"><b>2026–27 School Demand Report</b><span>Seats, language programs and waitlist sizes</span></a>
 <a href="https://www.bostonpublicschools.org/students-families/universal-pre-k-boston/about"><b>Boston Pre-K with Community Partners</b><span>The backup lottery</span></a>
@@ -212,7 +220,7 @@ footer{font-size:14px;color:var(--soft)}
 const Y=2027, start=Date.UTC(2026,10,1), end=Date.UTC(Y,9,1), span=end-start;
 const pct=(m,d,y=Y)=>((Date.UTC(y,m-1,d)-start)/span*100).toFixed(2);
 const rows=[
- {t:"BPS School Tours",d:"November – December",k:"bar",a:[11,1,2026],b:[12,31,2026]},
+ {t:"BPS School Tours",d:"November – January",k:"bar",a:[11,1,2026],b:[1,31,2027]},
  {t:"BPS Showcase of Schools",d:"December 12, 9 AM – 1 PM, Bruce Bolling Building",k:"pin",a:[12,12,2026]},
  {t:"Register in Avela",d:"January 5 – February 5",k:"bar",a:[1,5],b:[2,5]},
  {t:"Assignment Notifications",d:"March 31",k:"pin",a:[3,31]},
