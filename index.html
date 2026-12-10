@@ -115,7 +115,7 @@ footer{font-size:14px;color:var(--soft)}
 <ol class="steps">
 <li class="step"><div class="when">Now</div><div>
 <h3>Find your school list</h3>
-<p>Your list of 10 to 14 schools depends on your home address. Look it up on the <a href="https://boston.explore.avela.org/">Great Starts website</a> (<a href="https://youtu.be/ZYFch1miixI?si=U36w7bOi_N844m8A">how-to video</a>) and check last year's <a href="https://docs.google.com/spreadsheets/d/1TZDVvQE-N1btyTBTUx8GhWDx4zH3HccQxsVZDDqfXzU/edit?gid=497920146#gid=497920146">2026–27 School Demand Report</a>.</p>
+<p>Your list of schools (usually 12–14) depends on your home address. Look it up on the <a href="https://boston.explore.avela.org/">Great Starts website</a> (<a href="https://youtu.be/ZYFch1miixI?si=U36w7bOi_N844m8A">how-to video</a>) and check last year's <a href="https://docs.google.com/spreadsheets/d/1TZDVvQE-N1btyTBTUx8GhWDx4zH3HccQxsVZDDqfXzU/edit?gid=497920146#gid=497920146">2026–27 School Demand Report</a>.</p>
 </div></li>
 <li class="step"><div class="when">November – January</div><div>
 <h3>BPS School Tours</h3>
@@ -183,7 +183,7 @@ footer{font-size:14px;color:var(--soft)}
 <div class="wrap two">
 <div>
 <h2 id="open-seats">Open BPS seats last year, by grade</h2>
-<p>Rough counts from the demand report. K0 is the hardest to get.</p>
+<p>Based on the <a href="https://docs.google.com/spreadsheets/d/1TZDVvQE-N1btyTBTUx8GhWDx4zH3HccQxsVZDDqfXzU/edit?gid=497920146#gid=497920146">BPS demand report</a>.</p>
 <div class="seats" id="seats"></div>
 <p class="small">K0 (age 3): pilot program; most seats tend to go to special ed students or younger siblings of families already at the school.<br>K1 (age 4 by Sept 1): better odds, though not universal yet.<br>K2 (age 5 by Sept 1): a seat for every child, but maybe not at the school you want.</p>
 </div>
@@ -236,8 +236,8 @@ document.getElementById('rows').innerHTML=rows.map(r=>{
  const mark=r.k==='pin'?`<div class="pin" style="left:${l}%"></div>`:`<div class="${r.k}" style="left:${l}%;width:${(pct(...r.b)-l).toFixed(2)}%"></div>`;
  return `<div class="row"><div class="lab"><b>${r.t}</b><span>${r.d}</span></div><div class="tr">${mark}</div></div>`;
 }).join('');
-const seats=[["K0",200],["K1",1800],["K2",1500]], mx=1800;
-document.getElementById('seats').innerHTML=seats.map(([g,n])=>`<div class="seat"><b>${g}</b><div><div class="m" style="width:${n/mx*100}%"></div></div><span>~${n.toLocaleString('en-US')}</span></div>`).join('');
+const seats=[["K0",341,""],["K1",1748,""],["K2",1469,""]], mx=Math.max(...seats.map(r=>r[1]));
+document.getElementById('seats').innerHTML=seats.map(([g,n,a])=>`<div class="seat"><b>${g}</b><div><div class="m" style="width:${n/mx*100}%"></div></div><span>${a}${n.toLocaleString('en-US')}</span></div>`).join('');
 }
 </script>
 </body>
